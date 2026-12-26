@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AndroidVersions</string>
+    <string name="header_title">Android Versions</string>
+    <string name="sort_by_name">Sort: A-Z</string>
+    <string name="sort_by_version">Sort: Version ↓</string>
+    <string name="version_label">Android %1$s</string>
+    <string name="selected_message">You selected: %1$s (%2$s)</string>
+</resources>

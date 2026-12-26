@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#121619</color>
+    <color name="header_text">#EDF2F7</color>
+    <color name="row_even">#1F252B</color>
+    <color name="row_odd">#1D2E26</color>
+    <color name="title_text">#F1F5F9</color>
+    <color name="version_text">#A8B8C6</color>
+    <color name="primary_green">#66BB8A</color>
+    <color name="button_text">#0F2418</color>
+    <color name="logo_bg">#2A323A</color>
+</resources>
